@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><link rel="icon" href="data:,">
+<title>Soporte al cliente con RAG, muestra</title><link rel="stylesheet" href="estilo.css"><link rel="stylesheet" href="muestra.css"></head><body><main>
+<p class="aviso">Versión de muestra. Funciona dentro de tu navegador y no envía nada. Las preguntas de ejemplo muestran la respuesta que dio Claude en la prueba; para el resto busca solo por palabras y muestra lo que dicen los documentos, así que encuentra menos que la versión completa. <a href="https://github.com/Yop007N/soporte-rag">Ver el código completo</a></p>
+<nav class="fila"><button id="ver-cliente" type="button" aria-pressed="true">Cliente</button><button id="ver-panel" type="button" class="b" aria-pressed="false">Panel</button></nav>
+<div id="cliente">
+<h1>¿En qué te ayudamos?</h1><p class="s">Tienda ficticia de artículos de camping.</p>
+<form id="f"><input id="q" aria-label="Tu consulta" maxlength="500" required autocomplete="off" placeholder="Escribí tu consulta"><button>Preguntar</button></form>
+<div id="ejemplos" class="fila"></div>
+<section id="respuesta" aria-live="polite"></section>
+<section id="persona" hidden><h2>Hablar con una persona</h2><p class="s">En esta muestra la consulta solo aparece en el Panel de esta misma página. No hace falta dejar ningún dato.</p>
+<button id="derivar" type="button">Dejar la consulta</button><p id="estado" role="status"></p></section>
+</div>
+<div id="panel" hidden>
+<h1>Panel de soporte</h1><p class="s">En la versión completa pide clave y muestra también el gasto en Claude contra el tope. Acá los cambios se pierden al cerrar la página.</p>
+<h2>Esperan a una persona</h2><div id="pedidos"></div>
+<h2>Qué falta en los documentos</h2><p class="s">Consultas que quedaron sin respuesta. Agregá el dato abajo y volvé a preguntar.</p><div id="mejorar"></div>
+<h2>Documentos</h2><select id="cual" aria-label="Documento"></select>
+<form id="editar"><textarea id="texto" aria-label="Texto del documento" spellcheck="false"></textarea><button>Guardar</button><span id="guardado" class="s" role="status"></span></form>
+</div>
+</main><script type="module" src="muestra.js"></script></body></html>

@@ -1,0 +1,206 @@
+{
+ "documentos": {
+  "cambios-y-devoluciones": "# Cambios y devoluciones\n\n## Plazo para devolver\nEl cliente tiene 30 días corridos desde la entrega para devolver un producto sin uso, con su etiqueta y su empaque original.\n\n## Productos sin devolución\nNo se aceptan devoluciones de ropa interior térmica, cantimploras abiertas, cartuchos de gas ni productos comprados en liquidación final.\n\n## Cómo se devuelve el dinero\nEl reintegro se hace por el mismo medio de pago dentro de los 10 días hábiles posteriores a la recepción del producto. En pagos con tarjeta de crédito puede verse recién en el resumen siguiente.\n\n## Cambio de talle\nEl primer cambio de talle es gratis, con retiro y entrega incluidos. Desde el segundo cambio el cliente paga el envío.\n\n## Producto equivocado o dañado\nSi llegó un artículo distinto al pedido o roto por el transporte, el cliente avisa dentro de las 72 horas con una foto. La empresa paga el retiro y envía el reemplazo sin costo.\n",
+  "envios": "# Política de envíos\n\n## Plazos de entrega\nLos pedidos confirmados antes de las 14:00 se despachan el mismo día hábil. En Asunción y Gran Asunción la entrega demora 24 horas hábiles. En el resto del país demora entre 2 y 4 días hábiles.\n\n## Costo del envío\nEl envío es gratis en compras desde 350.000 guaraníes. Por debajo de ese monto cuesta 25.000 guaraníes en Gran Asunción y 40.000 guaraníes en el interior.\n\n## Artículos voluminosos\nLas bicicletas armadas, las carpas de más de seis plazas y los kayaks viajan por transportadora. El costo se cotiza aparte y la entrega demora hasta 7 días hábiles.\n\n## Pedido no recibido\nSi el paquete no llegó en el plazo indicado, el cliente avisa a soporte con el número de pedido. Se abre un reclamo con el correo y se responde en 48 horas hábiles. Si el paquete se declara perdido, se reenvía el producto o se devuelve el dinero, a elección del cliente.\n\n## Retiro en el local\nEl retiro en el local de Luque no tiene costo. El pedido se guarda durante 10 días corridos; pasado ese plazo se cancela y se devuelve el dinero.\n",
+  "garantia": "# Garantía\n\n## Cobertura por tipo de producto\nLas mochilas y carpas tienen 24 meses de garantía. Las linternas y otros artículos electrónicos tienen 12 meses. El calzado tiene 6 meses.\n\n## Qué no cubre\nLa garantía no cubre el desgaste normal, los cortes, las quemaduras ni los daños por lavado en lavarropas. Tampoco cubre productos reparados por terceros.\n\n## Cómo pedir la garantía\nEl cliente envía la factura, dos fotos de la falla y una descripción breve. El taller responde con un diagnóstico en 5 días hábiles.\n\n## Reparación o reemplazo\nPrimero se intenta reparar. Si la reparación demora más de 20 días hábiles o no es posible, se entrega un producto nuevo igual o de valor equivalente.\n",
+  "mayoristas": "# Ventas mayoristas\n\n## Requisitos\nPara comprar como mayorista se necesita RUC activo y una primera compra de al menos 3.000.000 de guaraníes. Las siguientes no tienen monto mínimo.\n\n## Descuentos\nEl descuento es de 15 % desde 10 unidades del mismo artículo y de 22 % desde 50 unidades. No se acumula con otras promociones.\n\n## Crédito\nDespués de tres compras pagadas en término se puede pedir crédito a 30 días. La aprobación la da administración y demora 3 días hábiles.\n\n## Devoluciones mayoristas\nLos mayoristas tienen 15 días corridos para devolver y solo se aceptan cajas cerradas.\n\n## Personalización con logo\nSe puede estampar el logo de la empresa en mochilas y remeras desde 30 unidades. La producción demora 12 días hábiles y no admite devolución.\n",
+  "pagos-y-facturacion": "# Pagos y facturación\n\n## Medios de pago\nSe aceptan tarjetas de crédito y débito, transferencia bancaria y billeteras electrónicas. No se acepta efectivo contra entrega.\n\n## Cuotas\nCon tarjeta de crédito se puede pagar en 6 cuotas sin interés en compras desde 600.000 guaraníes. En 12 cuotas se aplica el interés del banco emisor.\n\n## Transferencia bancaria\nEl pedido se reserva por 48 horas. Si el comprobante no llega en ese plazo, la reserva se libera de forma automática.\n\n## Factura a nombre de una empresa\nPara recibir factura con RUC hay que cargar los datos antes de confirmar la compra. Una vez emitida, la factura se puede corregir solo dentro del mismo mes.\n\n## Pago rechazado\nSi la tarjeta es rechazada, el pedido queda pendiente durante 24 horas y se puede intentar con otro medio sin volver a cargar el carrito.\n",
+  "soporte-y-cuenta": "# Soporte y cuenta\n\n## Horario de atención\nSoporte atiende de lunes a viernes de 8:00 a 18:00 y los sábados de 8:00 a 12:00. Los domingos y feriados no hay atención.\n\n## Cancelar un pedido\nUn pedido se puede cancelar sin costo mientras no se haya despachado. Si ya salió, corresponde seguir la política de devoluciones.\n\n## Cambiar la dirección\nLa dirección de entrega se puede modificar desde la cuenta hasta el momento del despacho. Después hay que llamar a soporte y el cambio puede sumar un día.\n\n## Programa de puntos\nCada 10.000 guaraníes de compra suman 1 punto. Con 100 puntos se obtiene un vale de 50.000 guaraníes. Los puntos vencen a los 12 meses.\n\n## Eliminar la cuenta\nEl cliente puede pedir la baja de su cuenta por correo. Los datos personales se borran en 15 días hábiles, salvo las facturas, que se guardan por obligación legal.\n"
+ },
+ "guardadas": {
+  "¿Cuánto tarda en llegar un pedido a Encarnación?": {
+   "estado": "respondida",
+   "respuesta": "Encarnación no aparece como ciudad específica en los documentos. Solo indican que en Asunción y Gran Asunción la entrega demora 24 horas hábiles, y que en el resto del país demora entre 2 y 4 días hábiles. Por eso, para Encarnación, el plazo sería de 2 a 4 días hábiles, aunque el documento no lo menciona por nombre.",
+   "pasajes": [
+    "envios#Plazos de entrega"
+   ]
+  },
+  "¿Desde qué monto no pago el envío?": {
+   "estado": "respondida",
+   "respuesta": "El envío es gratis desde compras de 350.000 guaraníes.",
+   "pasajes": [
+    "envios#Costo del envío"
+   ]
+  },
+  "Compré un kayak, ¿cuándo me llega?": {
+   "estado": "respondida",
+   "respuesta": "Un kayak viaja por transportadora y su entrega demora hasta 7 días hábiles. Las bicicletas armadas, las carpas de más de seis plazas y los kayaks viajan por transportadora. El costo se cotiza aparte y la entrega demora hasta 7 días hábiles.",
+   "pasajes": [
+    "envios#Artículos voluminosos"
+   ]
+  },
+  "Me quedó chica la campera, ¿me cobran por cambiarla?": {
+   "estado": "respondida",
+   "respuesta": "El primer cambio de talle es gratis, con retiro y entrega incluidos. Desde el segundo cambio el cliente paga el envío.",
+   "pasajes": [
+    "cambios-y-devoluciones#Cambio de talle"
+   ]
+  },
+  "¿En cuánto tiempo me devuelven la plata?": {
+   "estado": "respondida",
+   "respuesta": "Te devuelven el dinero dentro de los 10 días hábiles posteriores a la recepción del producto, por el mismo medio de pago. En pagos con tarjeta de crédito puede verse recién en el resumen siguiente.",
+   "pasajes": [
+    "cambios-y-devoluciones#Cómo se devuelve el dinero"
+   ]
+  },
+  "¿Cuánta garantía tiene una mochila?": {
+   "estado": "respondida",
+   "respuesta": "Una mochila tiene 24 meses de garantía.",
+   "pasajes": [
+    "garantia#Cobertura por tipo de producto"
+   ]
+  },
+  "¿Puedo pagar en efectivo cuando me entregan?": {
+   "estado": "respondida",
+   "respuesta": "No, no se acepta efectivo contra entrega. Se aceptan tarjetas de crédito y débito, transferencia bancaria y billeteras electrónicas.",
+   "pasajes": [
+    "pagos-y-facturacion#Medios de pago"
+   ]
+  },
+  "¿Hasta cuándo me guardan el pedido si pago por transferencia?": {
+   "estado": "respondida",
+   "respuesta": "Si pagás por transferencia, el pedido se reserva por 48 horas. Si el comprobante no llega en ese plazo, la reserva se libera de forma automática.",
+   "pasajes": [
+    "pagos-y-facturacion#Transferencia bancaria"
+   ]
+  },
+  "¿Qué descuento tengo si llevo 60 linternas?": {
+   "estado": "respondida",
+   "respuesta": "El documento de descuentos mayoristas indica que el descuento es de 15 % desde 10 unidades del mismo artículo y de 22 % desde 50 unidades. Con 60 linternas del mismo artículo corresponde el 22 %, aunque ese descuento aplica a ventas mayoristas, y no se acumula con otras promociones.",
+   "pasajes": [
+    "mayoristas#Descuentos"
+   ]
+  },
+  "¿Atienden los sábados a la tarde?": {
+   "estado": "respondida",
+   "respuesta": "Según los documentos, el sábado la atención es solo por la mañana, de 8:00 a 12:00. Soporte atiende de lunes a viernes de 8:00 a 18:00 y los sábados de 8:00 a 12:00. No hay información sobre atención por la tarde los sábados, así que no puedo confirmarla.",
+   "pasajes": [
+    "soporte-y-cuenta#Horario de atención"
+   ]
+  },
+  "¿Tienen local en Ciudad del Este?": {
+   "estado": "sin_dato",
+   "respuesta": "",
+   "pasajes": []
+  },
+  "¿Alquilan carpas por fin de semana?": {
+   "estado": "sin_dato",
+   "respuesta": "",
+   "pasajes": []
+  },
+  "¿Hacen envíos a Brasil?": {
+   "estado": "sin_dato",
+   "respuesta": "",
+   "pasajes": []
+  },
+  "¿Quién es el gerente de la empresa?": {
+   "estado": "sin_dato",
+   "respuesta": "",
+   "pasajes": []
+  },
+  "Mi paquete nunca apareció, ¿qué hago?": {
+   "estado": "respondida",
+   "respuesta": "Tenés que avisar a soporte con el número de pedido. Se abre un reclamo con el correo y se responde en 48 horas hábiles. Si el paquete se declara perdido, se reenvía el producto o se devuelve el dinero, a elección del cliente.",
+   "pasajes": [
+    "envios#Pedido no recibido"
+   ]
+  },
+  "¿Cuántos días tengo para pasar a buscar mi compra?": {
+   "estado": "sin_dato",
+   "respuesta": "",
+   "pasajes": [
+    "envios#Retiro en el local"
+   ]
+  },
+  "Me mandaron otra cosa, no lo que pedí": {
+   "estado": "sin_dato",
+   "respuesta": "",
+   "pasajes": [
+    "cambios-y-devoluciones#Producto equivocado o dañado"
+   ]
+  },
+  "¿Puedo devolver algo que compré en liquidación?": {
+   "estado": "respondida",
+   "respuesta": "No, los productos comprados en liquidación final no se pueden devolver. No se aceptan devoluciones de ropa interior térmica, cantimploras abiertas, cartuchos de gas ni productos comprados en liquidación final.",
+   "pasajes": [
+    "cambios-y-devoluciones#Productos sin devolución"
+   ]
+  },
+  "Lavé la mochila en el lavarropas y se rompió, ¿me la cubren?": {
+   "estado": "respondida",
+   "respuesta": "No, la garantía no cubre los daños por lavado en lavarropas. La garantía no cubre el desgaste normal, los cortes, las quemaduras ni los daños por lavado en lavarropas. Aunque las mochilas tienen 24 meses de garantía, ese daño queda excluido.",
+   "pasajes": [
+    "garantia#Qué no cubre"
+   ]
+  },
+  "¿Qué papeles mando para reclamar una falla?": {
+   "estado": "respondida",
+   "respuesta": "Para reclamar una falla tenés que enviar la factura, dos fotos de la falla y una descripción breve del problema.  Después, el taller responde con un diagnóstico en 5 días hábiles.",
+   "pasajes": [
+    "garantia#Cómo pedir la garantía"
+   ]
+  },
+  "¿Se puede pagar en 6 veces sin recargo?": {
+   "estado": "respondida",
+   "respuesta": "Sí, con tarjeta de crédito se puede pagar en 6 cuotas sin interés, pero solo en compras desde 600.000 guaraníes.",
+   "pasajes": [
+    "pagos-y-facturacion#Cuotas"
+   ]
+  },
+  "La factura salió con el RUC mal, ¿la pueden arreglar?": {
+   "estado": "respondida",
+   "respuesta": "Sí, pero solo dentro del mismo mes en que se emitió la factura. Una vez emitida, la factura se puede corregir solo dentro del mismo mes. Si ya pasó ese plazo, los documentos no indican cómo proceder.",
+   "pasajes": [
+    "pagos-y-facturacion#Factura a nombre de una empresa"
+   ]
+  },
+  "Soy revendedor, ¿cuánto plazo tengo para devolver?": {
+   "estado": "respondida",
+   "respuesta": "Como revendedor mayorista, tenés 15 días corridos para devolver, y solo se aceptan cajas cerradas.",
+   "pasajes": [
+    "mayoristas#Devoluciones mayoristas"
+   ]
+  },
+  "Quiero remeras con la marca de mi negocio": {
+   "estado": "respondida",
+   "respuesta": "Podés estampar el logo de tu empresa en remeras, pero desde 30 unidades, según la política de ventas mayoristas. La producción demora 12 días hábiles y no admite devolución.",
+   "pasajes": [
+    "mayoristas#Personalización con logo"
+   ]
+  },
+  "Me arrepentí de la compra y todavía no salió": {
+   "estado": "respondida",
+   "respuesta": "Si el pedido todavía no fue despachado, se puede cancelar sin costo mientras no se haya despachado. Los documentos no indican un plazo específico para hacerlo, así que conviene consultar cuanto antes.",
+   "pasajes": [
+    "soporte-y-cuenta#Cancelar un pedido"
+   ]
+  },
+  "Quiero que borren mis datos": {
+   "estado": "respondida",
+   "respuesta": "El cliente puede pedir la baja de su cuenta por correo. Los datos personales se borran en 15 días hábiles, salvo las facturas, que se guardan por obligación legal.",
+   "pasajes": [
+    "soporte-y-cuenta#Eliminar la cuenta"
+   ]
+  },
+  "¿Venden bicicletas eléctricas?": {
+   "estado": "sin_dato",
+   "respuesta": "",
+   "pasajes": []
+  },
+  "¿Tienen trabajo disponible?": {
+   "estado": "sin_dato",
+   "respuesta": "",
+   "pasajes": []
+  },
+  "¿Dan cursos de escalada?": {
+   "estado": "sin_dato",
+   "respuesta": "",
+   "pasajes": []
+  },
+  "¿Cuál es el número de WhatsApp?": {
+   "estado": "sin_dato",
+   "respuesta": "",
+   "pasajes": []
+  }
+ }
+}
