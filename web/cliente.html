@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ayuda</title><link rel="stylesheet" href="/estilo.css"></head><body><main>
+<h1>¿En qué te ayudamos?</h1>
+<p class="s">Tienda ficticia de artículos de camping. Responde un asistente automático con los documentos de la tienda.</p>
+<form id="f"><input id="q" aria-label="Tu consulta" maxlength="500" required autocomplete="off" placeholder="Escribí tu consulta"><button>Preguntar</button></form>
+<div id="ejemplos" class="fila"></div>
+<section id="respuesta" aria-live="polite"></section>
+<section id="persona" hidden><h2>Hablar con una persona</h2>
+<p class="s">Dejá un correo o teléfono y te respondemos. Lo usamos solo para esta consulta.</p>
+<form id="fp"><input id="contacto" aria-label="Correo o teléfono" maxlength="120" required placeholder="Correo o teléfono"><button>Enviar consulta</button></form>
+<p id="estado" role="status"></p></section>
+</main><script src="/cliente.js"></script></body></html>

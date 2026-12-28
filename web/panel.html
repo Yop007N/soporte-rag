@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panel de soporte</title><link rel="stylesheet" href="/estilo.css"></head><body><main class="ancho">
+<h1>Panel de soporte</h1>
+<form id="entrar"><input id="clave" type="password" aria-label="Clave del panel" placeholder="Clave del panel" autocomplete="off" required><button>Entrar</button></form>
+<p id="error" class="error" role="alert"></p>
+<div id="panel" hidden>
+<h2>Gasto en Claude</h2><p id="modelo" class="s"></p><div id="gasto"></div>
+<h2>Esperan a una persona</h2><div id="pedidos"></div>
+<h2>Qué falta en los documentos</h2><p class="s">Consultas sin respuesta o marcadas como «no me sirvió». Agregá el dato abajo y la próxima vez se responde sola.</p><div id="mejorar"></div>
+<h2>Documentos</h2><div class="fila"><select id="cual" aria-label="Documento"></select><button id="nuevo" class="b" type="button">Nuevo</button></div>
+<form id="editar"><textarea id="texto" aria-label="Texto del documento" spellcheck="false"></textarea><button>Guardar y actualizar</button><span id="guardado" class="s" role="status"></span></form>
+</div></main><script src="/panel.js"></script></body></html>
