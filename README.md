@@ -4,7 +4,11 @@ El cliente pregunta y recibe una respuesta sacada de los documentos de la tienda
 
 **[Probar la muestra en línea](https://yop007n.github.io/soporte-rag/)**. Funciona dentro del navegador, no llama a Claude y no envía nada: muestra las respuestas guardadas de la prueba y, para otras preguntas, los pasajes que encuentra buscando solo por palabras.
 
-![Pantalla del cliente](captura-cliente.jpg)
+![Portada de la muestra, con el buscador y preguntas de ejemplo](captura-portada.jpg)
+
+![Una respuesta con el documento de donde sale](captura-cliente.jpg)
+
+Las capturas son de la muestra en línea. La aplicación completa tiene pantallas más simples, consulta a Claude y muestra el gasto en el panel.
 
 ## Recorrido de una consulta
 
@@ -18,7 +22,7 @@ El cliente pregunta y recibe una respuesta sacada de los documentos de la tienda
 
 En `/panel`, con clave: gasto contra el tope, consultas que esperan a una persona, qué falta en los documentos y edición de los documentos. Al guardar, el cambio se usa enseguida y queda copia de la versión anterior.
 
-![Panel](captura-panel.jpg)
+![Panel del equipo en la muestra](captura-panel.jpg)
 
 ## Protecciones
 
