@@ -1,23 +1,59 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
-<meta name="referrer" content="no-referrer"><link rel="icon" href="data:,">
-<title>Soporte al cliente con RAG, muestra</title><link rel="stylesheet" href="estilo.css"><link rel="stylesheet" href="muestra.css"></head><body><main>
-<p class="aviso">Versión de muestra. Funciona dentro de tu navegador y no envía nada. Las preguntas de ejemplo muestran la respuesta que dio Claude en la prueba; para el resto busca solo por palabras y muestra lo que dicen los documentos, así que encuentra menos que la versión completa. <a href="https://github.com/Yop007N/soporte-rag">Ver el código completo</a></p>
-<nav class="fila"><button id="ver-cliente" type="button" aria-pressed="true">Cliente</button><button id="ver-panel" type="button" class="b" aria-pressed="false">Panel</button></nav>
+<meta name="referrer" content="no-referrer"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23123c4a'/%3E%3Cpath d='M16 7 27 25H5z' fill='%23ff8a4c'/%3E%3Cpath d='M16 14 21 25H11z' fill='%23123c4a'/%3E%3C/svg%3E">
+<meta name="description" content="Muestra de un soporte al cliente con RAG: responde con los documentos de la tienda y dice de dónde sale cada dato.">
+<title>Soporte al cliente con RAG</title><link rel="stylesheet" href="estilo.css"><link rel="stylesheet" href="muestra.css"></head><body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="barra">
+  <span class="marca"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path d="M16 5 29 27H3z" fill="#ff8a4c"/><path d="M16 5 29 27H16z" fill="#d9541e"/><path d="M16 14 22 27H10z" fill="#123c4a"/></svg><span>Tienda de camping <small>ficticia, para la demo</small></span></span>
+  <nav aria-label="Vistas"><button id="ver-cliente" type="button" aria-current="page">Ayuda</button><button id="ver-panel" type="button">Panel del equipo <span id="cuenta" class="cuenta"></span></button></nav>
+</header>
+<main id="contenido" tabindex="-1">
 <div id="cliente">
-<h1>¿En qué te ayudamos?</h1><p class="s">Tienda ficticia de artículos de camping.</p>
-<form id="f"><input id="q" aria-label="Tu consulta" maxlength="500" required autocomplete="off" placeholder="Escribí tu consulta"><button>Preguntar</button></form>
-<div id="ejemplos" class="fila"></div>
-<section id="respuesta" aria-live="polite"></section>
-<section id="persona" hidden><h2>Hablar con una persona</h2><p class="s">En esta muestra la consulta solo aparece en el Panel de esta misma página. No hace falta dejar ningún dato.</p>
-<button id="derivar" type="button">Dejar la consulta</button><p id="estado" role="status"></p></section>
+  <section class="portada">
+    <svg class="paisaje" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs><linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#123c4a"/><stop offset=".62" stop-color="#2b6a75"/><stop offset="1" stop-color="#f3a670"/></linearGradient>
+      <linearGradient id="lago" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e79a6a"/><stop offset="1" stop-color="#1d5561"/></linearGradient></defs>
+      <path d="M0 0h1440v520H0z" fill="url(#cielo)"/>
+      <circle cx="980" cy="338" r="50" fill="#ffd9a3"/>
+      <path d="M0 372 170 268l110 66 170-128 190 150 150-86 190 104 150-96 130 78 180-102v246H0z" fill="#3f7c84"/>
+      <path d="M0 410 210 330l200 66 230-52 260 64 240-70 300 76v96H0z" fill="#235863"/>
+      <path d="M0 418h1440v50H0z" fill="url(#lago)"/>
+      <path d="M890 430h180v3H890zM920 440h120v3H920z" fill="#ffd9a3"/>
+      <path d="M0 452c240-26 460 8 720 2s480-30 720-6v72H0z" fill="#0d2d38"/>
+      <g fill="#0d2d38"><path d="m60 470 34-150 34 150zM118 474l26-112 26 112zM1330 466l36-168 36 168zM1282 470l25-108 25 108z"/></g>
+      <path d="M1010 480 1094 366l110 114z" fill="#ff8a4c"/><path d="M1094 366 1204 480h-72z" fill="#d9541e"/><path d="M1094 366 1132 480h-66z" fill="#ffe0a8"/><path d="M1094 366 1099 480h-33z" fill="#ffc272"/>
+      <path d="M970 484h270v5H970z" fill="#08222b"/>
+    </svg>
+    <div class="dentro">
+      <h1>¿En qué te ayudamos?</h1>
+      <p>Preguntá con tus palabras. La respuesta sale de los documentos de la tienda.</p>
+      <form id="f" role="search"><label class="oculto" for="q">Tu consulta</label><input id="q" maxlength="500" autocomplete="off" enterkeyhint="search" placeholder="Por ejemplo, ¿cuánto tarda el envío?"><button>Preguntar</button></form>
+      <p id="falta" class="falta" role="alert"></p>
+      <ul id="ejemplos" aria-label="Preguntas frecuentes"></ul>
+    </div>
+  </section>
+  <div class="cuerpo">
+    <section id="respuesta" aria-live="polite" tabindex="-1" hidden></section>
+    <section aria-labelledby="t-temas"><h2 id="t-temas">Temas de ayuda</h2><div id="temas"></div></section>
+  </div>
 </div>
-<div id="panel" hidden>
-<h1>Panel de soporte</h1><p class="s">En la versión completa pide clave y muestra también el gasto en Claude contra el tope. Acá los cambios se pierden al cerrar la página.</p>
-<h2>Esperan a una persona</h2><div id="pedidos"></div>
-<h2>Qué falta en los documentos</h2><p class="s">Consultas que quedaron sin respuesta. Agregá el dato abajo y volvé a preguntar.</p><div id="mejorar"></div>
-<h2>Documentos</h2><select id="cual" aria-label="Documento"></select>
-<form id="editar"><textarea id="texto" aria-label="Texto del documento" spellcheck="false"></textarea><button>Guardar</button><span id="guardado" class="s" role="status"></span></form>
+<div id="panel" class="cuerpo" hidden>
+  <h1>Panel del equipo</h1>
+  <p class="s">Acá se atiende lo que el asistente no pudo responder y se corrige lo que sabe.</p>
+  <div class="dos">
+    <section class="caja" aria-labelledby="t-ped"><h2 id="t-ped">Esperan a una persona</h2><ul id="pedidos"></ul></section>
+    <section class="caja" aria-labelledby="t-fal"><h2 id="t-fal">Preguntas sin respuesta</h2><ul id="mejorar"></ul></section>
+  </div>
+  <section aria-labelledby="t-doc"><h2 id="t-doc">Lo que sabe el asistente</h2>
+  <p class="s">Cada tema tiene secciones cortas. Lo que guardes se usa en la próxima respuesta.</p>
+  <div class="editor"><div id="docs" role="group" aria-label="Temas"></div>
+  <form id="editar" novalidate><h3 id="titulo-doc" tabindex="-1"></h3><div id="secciones"></div><button id="agregar" type="button" class="b">Agregar sección</button>
+  <div id="guardar" class="guardar" hidden><span id="estado-doc" role="status">Hay cambios sin guardar</span><button id="descartar" type="button" class="b">Descartar</button><button>Guardar</button></div></form></div></section>
 </div>
-</main><script type="module" src="muestra.js"></script></body></html>
+</main>
+<footer><p><strong>Es una muestra.</strong> Funciona dentro de tu navegador, no envía nada y los cambios se pierden al cerrar la página. Las respuestas redactadas son las que dio Claude en la prueba. Para otras preguntas busca por palabras y encuentra menos que la versión completa.</p><p><a href="https://github.com/Yop007N/soporte-rag">Ver el código y los resultados</a></p></footer>
+<div id="aviso" class="aviso" role="status"></div>
+<noscript><p class="cuerpo">Esta muestra necesita JavaScript.</p></noscript>
+<script type="module" src="muestra.js"></script></body></html>
