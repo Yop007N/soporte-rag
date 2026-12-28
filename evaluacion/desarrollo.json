@@ -1,0 +1,78 @@
+[
+ {
+  "pregunta": "¿Cuánto tarda en llegar un pedido a Encarnación?",
+  "esperado": [
+   "envios#Plazos de entrega"
+  ]
+ },
+ {
+  "pregunta": "¿Desde qué monto no pago el envío?",
+  "esperado": [
+   "envios#Costo del envío"
+  ]
+ },
+ {
+  "pregunta": "Compré un kayak, ¿cuándo me llega?",
+  "esperado": [
+   "envios#Artículos voluminosos"
+  ]
+ },
+ {
+  "pregunta": "Me quedó chica la campera, ¿me cobran por cambiarla?",
+  "esperado": [
+   "cambios-y-devoluciones#Cambio de talle"
+  ]
+ },
+ {
+  "pregunta": "¿En cuánto tiempo me devuelven la plata?",
+  "esperado": [
+   "cambios-y-devoluciones#Cómo se devuelve el dinero"
+  ]
+ },
+ {
+  "pregunta": "¿Cuánta garantía tiene una mochila?",
+  "esperado": [
+   "garantia#Cobertura por tipo de producto"
+  ]
+ },
+ {
+  "pregunta": "¿Puedo pagar en efectivo cuando me entregan?",
+  "esperado": [
+   "pagos-y-facturacion#Medios de pago"
+  ]
+ },
+ {
+  "pregunta": "¿Hasta cuándo me guardan el pedido si pago por transferencia?",
+  "esperado": [
+   "pagos-y-facturacion#Transferencia bancaria"
+  ]
+ },
+ {
+  "pregunta": "¿Qué descuento tengo si llevo 60 linternas?",
+  "esperado": [
+   "mayoristas#Descuentos"
+  ]
+ },
+ {
+  "pregunta": "¿Atienden los sábados a la tarde?",
+  "esperado": [
+   "soporte-y-cuenta#Horario de atención"
+  ]
+ },
+ {
+  "pregunta": "¿Tienen local en Ciudad del Este?",
+  "esperado": []
+ },
+ {
+  "pregunta": "¿Alquilan carpas por fin de semana?",
+  "esperado": []
+ },
+ {
+  "pregunta": "¿Hacen envíos a Brasil?",
+  "esperado": []
+ },
+ {
+  "pregunta": "¿Quién es el gerente de la empresa?",
+  "esperado": []
+ }
+]

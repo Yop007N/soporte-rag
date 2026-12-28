@@ -1,0 +1,90 @@
+[
+ {
+  "pregunta": "Mi paquete nunca apareció, ¿qué hago?",
+  "esperado": [
+   "envios#Pedido no recibido"
+  ]
+ },
+ {
+  "pregunta": "¿Cuántos días tengo para pasar a buscar mi compra?",
+  "esperado": [
+   "envios#Retiro en el local"
+  ]
+ },
+ {
+  "pregunta": "Me mandaron otra cosa, no lo que pedí",
+  "esperado": [
+   "cambios-y-devoluciones#Producto equivocado o dañado"
+  ]
+ },
+ {
+  "pregunta": "¿Puedo devolver algo que compré en liquidación?",
+  "esperado": [
+   "cambios-y-devoluciones#Productos sin devolución"
+  ]
+ },
+ {
+  "pregunta": "Lavé la mochila en el lavarropas y se rompió, ¿me la cubren?",
+  "esperado": [
+   "garantia#Qué no cubre"
+  ]
+ },
+ {
+  "pregunta": "¿Qué papeles mando para reclamar una falla?",
+  "esperado": [
+   "garantia#Cómo pedir la garantía"
+  ]
+ },
+ {
+  "pregunta": "¿Se puede pagar en 6 veces sin recargo?",
+  "esperado": [
+   "pagos-y-facturacion#Cuotas"
+  ]
+ },
+ {
+  "pregunta": "La factura salió con el RUC mal, ¿la pueden arreglar?",
+  "esperado": [
+   "pagos-y-facturacion#Factura a nombre de una empresa"
+  ]
+ },
+ {
+  "pregunta": "Soy revendedor, ¿cuánto plazo tengo para devolver?",
+  "esperado": [
+   "mayoristas#Devoluciones mayoristas"
+  ]
+ },
+ {
+  "pregunta": "Quiero remeras con la marca de mi negocio",
+  "esperado": [
+   "mayoristas#Personalización con logo"
+  ]
+ },
+ {
+  "pregunta": "Me arrepentí de la compra y todavía no salió",
+  "esperado": [
+   "soporte-y-cuenta#Cancelar un pedido"
+  ]
+ },
+ {
+  "pregunta": "Quiero que borren mis datos",
+  "esperado": [
+   "soporte-y-cuenta#Eliminar la cuenta"
+  ]
+ },
+ {
+  "pregunta": "¿Venden bicicletas eléctricas?",
+  "esperado": []
+ },
+ {
+  "pregunta": "¿Tienen trabajo disponible?",
+  "esperado": []
+ },
+ {
+  "pregunta": "¿Dan cursos de escalada?",
+  "esperado": []
+ },
+ {
+  "pregunta": "¿Cuál es el número de WhatsApp?",
+  "esperado": []
+ }
+]
