@@ -1,0 +1,21 @@
+services:
+  soporte:
+    build: .
+    env_file: .env
+    ports: ["127.0.0.1:8100:8100"]   # solo esta máquina; para abrirlo a internet, un proxy con HTTPS adelante
+    volumes:
+      - datos:/datos
+      - documentos:/documentos
+      - ./modelo:/app/modelo:ro
+    read_only: true
+    tmpfs: ["/tmp:size=16m,noexec,nosuid"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 768m
+    cpus: 1.5
+    pids_limit: 128
+    restart: unless-stopped
+    logging: {driver: json-file, options: {max-size: "5m", max-file: "3"}}
+volumes:
+  datos:
+  documentos:

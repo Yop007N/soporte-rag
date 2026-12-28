@@ -1,0 +1,6 @@
+.venv/
+modelo/
+datos/
+.env
+__pycache__/
+*.tmp
